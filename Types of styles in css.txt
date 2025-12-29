@@ -1,3 +1,5 @@
+Types of styles in css
+
 1.Inline CSS
 
 Styles are written directly inside an HTML tag.
@@ -43,3 +45,4 @@ p {
  Reusable and maintainable
 
  Used in real-world projects
+
