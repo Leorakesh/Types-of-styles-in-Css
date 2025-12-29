@@ -28,7 +28,7 @@ Styles are written inside a <style> tag within the <head> section.
 
 
 
-3️.External CSS
+3.External CSS
 
 Styles are written in a separate .css file and linked to HTML.
 
@@ -39,6 +39,7 @@ p {
 }
 
 
-🔹 Best practice
-🔹 Reusable and maintainable
-🔹 Used in real-world projects
+ Best practice
+ Reusable and maintainable
+
+ Used in real-world projects
