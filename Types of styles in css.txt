@@ -1,0 +1,44 @@
+1.Inline CSS
+
+Styles are written directly inside an HTML tag.
+
+<p style="color: red; font-size: 18px;">Hello World</p>
+
+
+Used for quick testing
+Not recommended for large projects
+
+
+
+2.Internal (Embedded) CSS
+
+Styles are written inside a <style> tag within the <head> section.
+
+<head>
+  <style>
+    p {
+      color: blue;
+    }
+  </style>
+</head>
+
+
+ Affects only that page
+ Better than inline, but still limited
+
+
+
+3️.External CSS
+
+Styles are written in a separate .css file and linked to HTML.
+
+<link rel="stylesheet" href="style.css">
+
+p {
+  color: green;
+}
+
+
+🔹 Best practice
+🔹 Reusable and maintainable
+🔹 Used in real-world projects
